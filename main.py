@@ -2,7 +2,7 @@
 import os
 
 OUT_DIR = "/output"
-# entry roast final. v2 — sharper turn, punch on "the privilege."
+# entry roast final. v3 — locked. setup-turn-punch, lands on "the privilege."
 LINE = (
     "My agent spent forty minutes renaming one variable, called it "
     "\"thinking deeply,\" and billed me for the privilege."
